@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-nano-banana-3"
+description = "Zero-VRAM ComfyUI custom nodes for Google Nano Banana 3 (gemini-nano-banana-3): 0.5K-8K generation, native 4-channel RGBA transparent PNGs, 3-6 RGBA layer decomposition, ComfyUI Mask Editor binary mask_url inpainting, and editable layered SVG export."
+version = "1.0.0"
+license = { text = "MIT" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/apimodels/comfyui-nano-banana-3"
+Documentation = "https://apimodels.app/docs/nano-banana-3"
+Homepage = "https://apimodels.app/models/nano-banana-3"
+
+[tool.comfy]
+PublisherId = "apimodels"
+DisplayName = "ComfyUI Nano Banana 3 (0.5K-8K, Layer Split, Mask & SVG)"
+Icon = "https://apimodels.app/icon.png"
