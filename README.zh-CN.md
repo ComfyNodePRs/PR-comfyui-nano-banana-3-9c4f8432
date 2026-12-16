@@ -33,6 +33,8 @@ export APIMODELS_API_KEY="sk_你的密钥"
 ## 相关文档与实测指南
 
 - **在线免代码工作台**：[https://apimodels.app/zh/models/nano-banana-3](https://apimodels.app/zh/models/nano-banana-3)
+- **3–6 层 RGBA 拆图与可编辑 `<svg>` DOM 在线交互检验台**：[https://apimodels.app/zh/nano-banana-3-layers-svg](https://apimodels.app/zh/nano-banana-3-layers-svg)
+- **Nano Banana 3 vs GPT Image 2.6 同题 2K 盲测与选型矩阵**：[https://apimodels.app/zh/compare/nano-banana-3-vs-gpt-image-2-6](https://apimodels.app/zh/compare/nano-banana-3-vs-gpt-image-2-6)
 - **国内直连 API 指南**：[https://apimodels.app/zh/access/nano-banana-3-api-china](https://apimodels.app/zh/access/nano-banana-3-api-china)
 - **32 组八大场景提示词库**：[https://apimodels.app/zh/nano-banana-3-prompts](https://apimodels.app/zh/nano-banana-3-prompts)
 - **解决人像“AI 塑料感”实测指南**：[https://apimodels.app/zh/blog/fix-nano-banana-3-ai-illustrated-look-photorealism-guide](https://apimodels.app/zh/blog/fix-nano-banana-3-ai-illustrated-look-photorealism-guide)

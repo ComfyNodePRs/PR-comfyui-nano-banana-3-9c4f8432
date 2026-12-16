@@ -43,6 +43,8 @@ Restart ComfyUI and drag [`workflows/nano_banana_3_layer_split_workflow.json`](.
 ## Related Benchmarks, Prompts & Documentation
 
 - **Browser Playground (Zero Code):** [https://apimodels.app/models/nano-banana-3](https://apimodels.app/models/nano-banana-3)
+- **Interactive 3–6 RGBA Layer & Live Editable `<svg>` DOM Inspector:** [https://apimodels.app/nano-banana-3-layers-svg](https://apimodels.app/nano-banana-3-layers-svg)
+- **Nano Banana 3 vs. GPT Image 2.6 (`Flare` & `Sunburst`) 2K Benchmark:** [https://apimodels.app/compare/nano-banana-3-vs-gpt-image-2-6](https://apimodels.app/compare/nano-banana-3-vs-gpt-image-2-6)
 - **REST API Reference:** [https://apimodels.app/docs/nano-banana-3](https://apimodels.app/docs/nano-banana-3)
 - **32 Tested Prompts (8 Scenarios):** [https://apimodels.app/nano-banana-3-prompts](https://apimodels.app/nano-banana-3-prompts) · [GitHub Dataset](https://github.com/apimodels/nano-banana-3-prompts)
 - **5-Provider API Invoice Audit (vs Official / fal.ai / OpenRouter / KIE):** [https://apimodels.app/compare/gemini-nano-banana-3-api-providers](https://apimodels.app/compare/gemini-nano-banana-3-api-providers)
